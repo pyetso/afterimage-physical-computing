@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Physical Computing Fall 2026</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {
+  font-family: "Poppins", sans-serif
+  }
+body {
+  font-size:16px;
+  }
+h1 { 
+  font-size:30px;
+  }
+h2 {
+  font-size:25px;
+  }
+  h3 {
+  font-size:18px;
+  }
+img {
+  width: 100%;
+  height: 100%;
+}
+.grid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto auto auto;;
+}
+.w3-half img{
+  margin-bottom:-6px;
+  margin-top:16px;
+  opacity:0.8;
+  cursor:pointer
+  } */
+.w3-half img:hover{
+  opacity:1
+  }
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+</style>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:200px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-display-topleft" style="display:none;font-size:22px"></a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>IXD<br>DESN 30146<br>Fall 2026</b></h3>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#Home" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#Module3" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 3</a> 
+    <a href="#Workshop1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 1</a> 
+    <a href="#Workshop2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 2</a>
+    <a href="#Activity1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 1</a> 
+    <a href="#Activity2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 2</a>
+    <a href="#AdditionalResearch" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Additional Research or Workshops</a>
+    <a href="#Project2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 3 Prototype</a> 
+  </div>
+</nav>
+
+<!-- Top menu on small screens
+<header class="w3-container w3-top w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Menu</span>
+</header> -->
+
+<!-- 
+  if you want to link your image to a video use one of the following alt links as an example:
+
+  alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
+  alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
+
+-->
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:220px;margin-right:20px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="default">
+    <h1 class="w3-jumbo" id="Home"><b>Physical Computing</b></h1>
+    <h1 class="w3-xxxlarge w3-text-blue"><b>Afterimage</b></h1>
+      <h1 class="w3-xxxlarge w3-text-blue"><b>Oleksandr Pyets · What happens when I move, and when I don’t?</b></h1>
+    <hr style="width:50px;border:5px solid grey" class="w3-round">
+  </div>
+  <!-- Boilerplate -->
+  <div id="Module3" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Module 3</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Activity Research</h2>
+    <h3>Module 3 was about testing a prototype in small steps: write down what I knew and didn’t know, pick the unknown that mattered most, test it, and look hard at what happened. Afterimage, my TouchDesigner portrait built from an iPhone depth camera, grew out of these workshops and activities. Click any image for a larger view and a caption.
+    </h3>
+  </div>
+  
+  <!-- Project 1 Photo grid (modal) -->
+  <div id="Workshop1" >
+    <h2>Workshop 1</h2>
+    <h3>Bodystorming: the new app user (November 25)</h3>
+    <p><b>The task:</b> Our group drew a scenario card that asked us to onboard a frustrated, sceptical new user to a complex service app, and we picked GO Transit with a trip from Toronto to Sheridan. One of us played the user and another played the phone screen, while two more stood in as app features.</p>
+    <p><b>What we found:</b> Acting it out exposed problems none of us had noticed on the screens. Our user searched for a route when the app wanted train times, and the buy-ticket button sat hidden under each departure. Booking a later train meant scrolling past every earlier one, because there was no way to search by time. Nothing reminded riders to have a ticket or ID ready for fare inspection either.</p>
+    <p><b>What I took from it:</b> The app works, yet it still leaves people unsure what to do next. I took that question back to Afterimage: will someone find the slow stillness response without asking what the artwork does?</p>
+    <div class="grid">
+      <img src="images/Workshop1/scenario_card.jpg" style="width:100%" onclick="onClick(this)" alt="Our scenario card: onboard a frustrated, sceptical new user to a complex service app.">
+      <img src="images/Workshop1/group_notes.jpg" style="width:100%" onclick="onClick(this)" alt="Our group’s notes on the GO Transit app, written while we acted out the trip.">
+    </div>
+  </div>
+  
+  <div id="Workshop2" class="w3-row-padding">
+    <h2>Workshop 2</h2>
+    <h3>Week 12: sound, light, and bodystorming my own piece</h3>
+    <p><b>Lecture and readings:</b> The Week 12 lecture covered Arduino shields, MP3 playback and addressable lighting. My project runs the other way round, with the microphone as an input and a rendered image as the output, so I borrowed the bodystorming method from Workshop 1 and pointed it at Afterimage instead. Márquez Segura et al. (2016) describe bodystorming for movement-based design; Schleicher et al. (2010) call it embodied designing, where acting a situation out shows you things paper can’t.</p>
+    <p><b>The visitor script:</b> Afterimage has no buttons. Where you stand, how you move, how long you stay and how loud you are make up the whole interface, so after every big change I stood in front of the display and walked through a five-step script. Arrive, and check that I recognize myself. Move, and see whether the white flashes read as my own movement. Stay still long enough to notice the colour shift, then make some noise and watch the air around me without losing my face. Finally leave, and see whether anything lingers before it fades. The images below follow those steps in order.</p>
+    <div class="grid">
+      <img src="images/Workshop2/1_arrive.jpg" style="width:100%" onclick="onClick(this)" alt="1. Arrive: the figure appears at once, and a moving hand flashes white.">
+      <img src="images/Workshop2/2_move.jpg" style="width:100%" onclick="onClick(this)" alt="2. Move: a hand pushed toward the camera turns white against the calmer body.">
+      <img src="images/Workshop2/3_stay_still.jpg" style="width:100%" onclick="onClick(this)" alt="3. Stay still: held long enough, the hands and torso turn purple.">
+      <img src="images/Workshop2/4_make_sound.jpg" style="width:100%" onclick="onClick(this)" alt="4. Make sound: a separate layer of atmosphere particles drifts further when it gets louder.">
+      <img src="images/Workshop2/5_leave.jpg" style="width:100%" onclick="onClick(this)" alt="5. Leave: scattered points stay for a moment and fade into the dark.">
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="Activity1" >
+    <h2>Activity 1: Can the portrait keep time?</h2>
+    <p><b>The question:</b> My Project 2 webcam portrait already reacted to sound and stillness. Activity 1 asked whether it could also remember where I’d been.</p>
+    <p><b>Knowns, unknowns and the test:</b> I knew instancing and Feedback TOPs worked in my network and that people recognized themselves in the portrait. What I didn’t know was whether stored frames would just look like flat stacked planes, whether people would read the traces as their own past, and whether webcam brightness could stand in for depth. Storing time came first because I could test it with the webcam I already had: 30 past frames went into a Texture 3D cache, each drawn a little further back in space, following a time-as-depth tutorial. An arm sweep turned into a fan of earlier arms.</p>
+    <p><b>Two bugs:</b> Two bugs slowed me down. The whole room became a solid slab of points until I found a shader with its two inputs swapped, and a 160 × 2700 texture broke the free licence’s 1280 px limit and rendered green and blue, which I fixed by packing the frames into a 5 × 6 atlas.</p>
+    <p><b>Why I changed the sensor:</b> The traces worked, but every past pose weighed as much as the present one and buried me. I was compensating for a camera that guesses shape from brightness, so Activity 2 started with a different sensor.</p>
+    <div class="grid">
+      <img src="images/Activity1/time_as_depth_1.jpg" style="width:100%" onclick="onClick(this)" alt="Time as depth, 2 s in: a dense red figure with bright overlapping areas.">
+      <img src="images/Activity1/time_as_depth_2.jpg" style="width:100%" onclick="onClick(this)" alt="6 s in: my arms and their earlier positions overlap.">
+      <img src="images/Activity1/time_as_depth_3.jpg" style="width:100%" onclick="onClick(this)" alt="14 s in: the hands read clearly while the still body has turned red.">
+      <img src="images/Activity1/background_slab.jpg" style="width:100%" onclick="onClick(this)" alt="The background slab: the whole room became a box of points, caused by two shader inputs in the wrong order.">
+      <img src="images/Activity1/stacked_planes.jpg" style="width:100%" onclick="onClick(this)" alt="With the slab gone, the 30 stored frames still read as flat layers behind the figure.">
+    </div>
+  </div>
+
+  <div id="Activity2" class="w3-row-padding">
+    <h2>Activity 2: Can depth sensing improve the figure?</h2>
+    <p><b>The question:</b> Activity 2 narrows the guide to the unknowns that matter most for the final prototype. Mine was whether a real depth camera could keep the face readable while movement, sound and stillness each got their own response.</p>
+    <p><b>From depth to points:</b> The iPhone 17 Pro’s front TrueDepth camera streams through the TDLiDAR app over NDI into TouchDesigner. A shader turns every pixel of a 240 × 320 depth image into a point, up to 76,800 of them, stored in a 32-bit float texture where red, green and blue hold x, y and z. At 8 bits the surface would show visible steps.</p>
+    <p><b>Four layers:</b> The figure ended up split into four layers. Presence, the live figure, is never distorted as a whole. Atmosphere drifts outward and goes further when it’s louder, memory drops short-lived fragments wherever you move, and history keeps echoes of earlier poses as real 3D points. Each part of the body also runs its own stillness timer, so a still torso goes from silver through blue to purple over about 20 seconds while a moving hand stays white.</p>
+    <p><b>What I learned:</b> My first memory version left a dense carpet of points behind me; cutting it from 35% to 5% of points made it read as fragments. Changing the input fixed what weeks of webcam workarounds couldn’t, though it’s still an approximate surface rather than a 3D scan, and I only use it as a visual input.</p>
+    <div class="grid">
+      <img src="images/Activity2/tdlidar_app.jpg" style="width:100%" onclick="onClick(this)" alt="TDLiDAR on the iPhone, streaming the front depth camera over NDI.">
+      <img src="images/Activity2/depth_to_points.jpg" style="width:100%" onclick="onClick(this)" alt="The depth image is resampled to 240 × 320, then a GLSL shader turns it into XYZ positions.">
+      <img src="images/Activity2/atmosphere_layer.jpg" style="width:100%" onclick="onClick(this)" alt="The atmosphere layer: a separate set of points drifting around the body.">
+      <img src="images/Activity2/local_stillness.jpg" style="width:100%" onclick="onClick(this)" alt="Local stillness: a still hand turns purple behind the network.">
+      <img src="images/Activity2/stillness_blue.jpg" style="width:100%" onclick="onClick(this)" alt="Hands held still start to turn blue while the body is already purple.">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="AdditionalResearch" class="w3-row-padding">
+    <h2>Additional Research or Workshops</h2>
+    <p><b>Rear LiDAR or front camera:</b> The last two weeks were mostly decisions. The rear LiDAR covers more of the room, which would suit a walk-in installation, but it picked up walls and furniture and turned the body almost pure white with no detail left in the face. I went back to the front camera, and Afterimage became a close, arm’s-length piece on a monitor.</p>
+    <p><b>Colour waves:</b> A fluid-like distortion of the whole body looked good for about a second before it wrecked the face. I replaced it with a soft band of colour that passes through the figure roughly every 7.5 seconds. Informal testing pointed the same way: eight people stayed between 30 seconds and 3 minutes, and the colour change took them longest to find, since it only starts once you stop moving.</p>
+    <p><b>Motion trail:</b> My newest experiment is a motion trail. It stores 24 past frames and lets only the points that moved leave a copy behind, tinted from ice blue to violet, so from the side you can see where my head and hand were a moment ago.</p>
+    <p><b>Earlier references:</b> Project 2 leaned on Text Rain (Camille Utterback and Romy Achituv, 1999), Body Movies (Rafael Lozano-Hemmer, 2001) and Pulse Room (Lozano-Hemmer, 2006), which all turn a body or a heartbeat into something a room can see.</p>
+    <p><b>New references:</b> For Project 3 I looked for work about traces and depth. Camille Utterback’s Untitled 5 (2004) is the closest: an overhead camera turns each visitor’s path into a line, standing still leaves a spray of dots, and when someone leaves, their line breaks into marks that later visitors push around before they fade. CLOUDS (James George and Jonathan Minard, 2014) filmed its interviews with a Kinect paired with a DSLR, so every speaker becomes a coloured point cloud you can view from any angle. In Chris Milk’s The Treachery of Sanctuary (2012), a Kinect turns a visitor’s shadow into birds, then lets the birds tear it apart, then gives it wings. Daniel Rozin’s Wooden Mirror (1999) builds a reflection out of 830 tilting wooden tiles. Each of them keeps the body recognizable while it’s made of something else, which is what I tried to do with light points.</p>
+    <p><b>Tutorials:</b> The time-as-depth cache in Activity 1 came from nicholaspjm’s <a href="https://www.youtube.com/watch?v=jD6eUtpi6ms" target="_blank">3D Time Displacement Video</a> tutorial. For turning images and webcam feeds into point clouds I worked through more of nicholaspjm’s videos (<a href="https://www.youtube.com/watch?v=3xNk2FgFKiM" target="_blank">Image &amp; Video to 3D PointCloud</a>, <a href="https://www.youtube.com/watch?v=Eztrogwaq0w" target="_blank">Webcam / Video Wispy PointClouds</a> and <a href="https://www.youtube.com/watch?v=J0K13okZROU" target="_blank">Point Cloud / Object Disintegration</a>), along with e (motion)’s <a href="https://www.youtube.com/watch?v=eQtRo4-Sjt8" target="_blank">PointCloud webcam effect</a> and Owsley Wylyfyrd’s <a href="https://www.youtube.com/watch?v=LXjfxJbTkn4" target="_blank">TouchDesigner &amp; Polycam Point Clouds</a>. The sound side drew on nicholaspjm’s <a href="https://www.youtube.com/watch?v=SlVoPnsQlbU" target="_blank">Audio Reactive Particles</a> and reflekkt’s <a href="https://www.youtube.com/watch?v=8ZgvxwmQGZw" target="_blank">Audioreactive Kinect Dancer</a>.</p>
+    <div class="grid">
+      <img src="images/AdditionalResearch/lidar_test.jpg" style="width:100%" onclick="onClick(this)" alt="Rear LiDAR test: the raw depth shows the room, and the figure comes out almost pure white.">
+      <img src="images/AdditionalResearch/colour_wave.jpg" style="width:100%" onclick="onClick(this)" alt="A colour wave passing through the figure while the face keeps its shape.">
+      <img src="images/AdditionalResearch/motion_trail.jpg" style="width:100%" onclick="onClick(this)" alt="Motion trail experiment, seen from the side: earlier positions trail behind the moving hand.">
+      <img src="images/AdditionalResearch/text_rain.jpg" style="width:100%" onclick="onClick(this)" alt="Text Rain, Camille Utterback and Romy Achituv, 1999. Shown for study; copyright stays with the artists.">
+      <img src="images/AdditionalResearch/body_movies.jpg" style="width:100%" onclick="onClick(this)" alt="Body Movies, Rafael Lozano-Hemmer, 2001. Shown for study; copyright stays with the artist.">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+  <!-- Boilerplate -->
+  <div id="Project2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 3</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Project 3 Final Prototype</h2>
+    <p><b>The piece:</b> Afterimage turns a live depth image of you into a figure made of light. Move, and the moving parts flash white and leave fading echoes; hold still, and each still part drifts from silver to blue to purple. Sound pushes the particles around you, a soft wave of colour passes through every few seconds, and when you walk away a few fragments hang on before they fade.</p>
+    <p><b>How it runs:</b> It runs on an iPhone 17 Pro front TrueDepth camera, streamed by TDLiDAR over NDI into a TouchDesigner GLSL particle system, and shows on a portrait monitor with a microphone for sound.</p>
+    <p>Click the image to play the demo, or <a href="images/final/afterimage_demo.mp4" target="_blank">open the video file</a>, or <a href="https://youtube.com/shorts/OqFPprGRpjA" target="_blank">watch it on YouTube</a>.</p>
+    <img src="images/final/afterimage_final.jpg" style="width:100%" onclick="onClick(this)" alt="Afterimage final prototype demo <video src='images/final/afterimage_demo.mp4' controls autoplay muted playsinline style='width:100%;max-height:80vh' onclick='event.stopPropagation()'></video>">
+  </div>
+  
+   <!-- Modal for full size images on click-->
+   <div id="modal01" class="w3-modal w3-grey" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-center w3-transparent" style ="padding:20px">
+      <img id="img01" class="w3-image">
+      <h2 id="caption"></h2>
+
+      <!-- <div id="urLink"></div> -->
+      <!-- <a id="urLink" class="container"><iframe class="responsive-iframe"></iframe></a> -->
+    <!-- </div> -->
+  </div>
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+<script>
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+
+  // var captionUrl = document.getElementById("urLink");
+  // captionUrl.innerHTML = element.url;
+
+  //document.getElementById("urLink").src = element.url;
+}
+</script>
+
+</body>
+</html>
